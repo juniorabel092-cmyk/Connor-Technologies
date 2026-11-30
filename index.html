@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Connor Technologies | Secure. Connect. Thrive.</title>
+<meta name="description" content="Connor Technologies helps people and businesses recover accounts, remove fake profiles and strengthen online security.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07152f;--panel:#0d2247;--line:#1d3a6e;--sky:#38bdf8;--gold:#f5b84b;--text:#eaf1ff;--mute:#a6b8d9;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--text);font:400 18px/1.65 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;line-height:1.12;margin:0}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:rgba(7,21,47,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.logo{display:flex;align-items:center;gap:10px;font:800 19px Manrope,sans-serif;color:var(--text);text-decoration:none}
+.logo svg{width:34px;height:34px}
+.logo span{color:var(--sky)}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{color:var(--mute);text-decoration:none;font-weight:600;font-size:16px}
+nav ul a:hover{color:var(--text)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hero{padding:72px 0 64px;display:grid;gap:40px;grid-template-columns:1.3fr 1fr;align-items:center}
+.hero h1{font-size:clamp(36px,7vw,62px);font-weight:800}
+.hero h1 em{display:block;color:var(--sky);font-style:normal}
+.hero p{color:var(--mute);max-width:50ch;margin:20px 0 28px}
+.btn{display:inline-block;background:var(--gold);color:#1a1200;font:700 17px Manrope,sans-serif;padding:13px 22px;border-radius:8px;text-decoration:none;margin:0 10px 10px 0}
+.btn.alt{background:transparent;color:var(--text);border:1px solid var(--sky)}
+.btn:hover{filter:brightness(1.1)}
+.shield{justify-self:center;width:min(280px,70vw)}
+section{padding:60px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(26px,4.6vw,38px);margin-bottom:12px;max-width:22ch}
+.lead{color:var(--mute);max-width:56ch;margin:0 0 32px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{margin:0;color:var(--mute);font-size:16.5px}
+.card .ic{width:34px;height:34px;border-radius:8px;background:var(--sky);color:var(--bg);display:grid;place-items:center;font:800 16px Manrope,sans-serif;margin-bottom:14px}
+.pay .ic{background:var(--gold)}
+.note{margin-top:22px;padding:16px 18px;border-left:4px solid var(--gold);background:var(--panel);color:var(--mute);font-size:16.5px;border-radius:0 8px 8px 0}
+details{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:12px}
+summary{cursor:pointer;font:700 17px Manrope,sans-serif}
+details p{margin:12px 0 0;color:var(--mute)}
+.mail{display:inline-block;font:800 clamp(18px,4.6vw,28px) Manrope,sans-serif;color:var(--sky);overflow-wrap:anywhere;margin-bottom:20px}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mute);font-size:15px}
+footer b{color:var(--text);font-family:Manrope,sans-serif}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:44px}.shield{order:-1;width:140px;justify-self:start}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="#home" aria-label="Connor Technologies home">
+<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 36 10v12c0 8-6.5 14.5-16 17C10.500 36.500 4 30 4 22V10z" fill="#0d2247" stroke="#38bdf8" stroke-width="2"/><path d="M25.500 15a7 7 0 1 0 0 10" fill="none" stroke="#f5b84b" stroke-width="3.200" stroke-linecap="round"/></svg>
+Connor<span>Technologies</span></a>
+<ul><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#payments">Payments</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<main class="wrap">
+<div class="hero" id="home">
+<div>
+<h1>Protect your accounts. <em>Take back control.</em></h1>
+<p>Connor Technologies helps people and small businesses recover hacked or locked accounts, remove fake profiles and build stronger online security.</p>
+<a class="btn" href="#contact">Get in touch</a><a class="btn alt" href="#services">See our services</a>
+</div>
+<svg class="shield" viewBox="0 0 200 220" role="img" aria-label="Connor Technologies shield emblem"><path d="M100 8 182 44v62c0 46-34 82-82 104C52 188 18 152 18 106V44z" fill="#0d2247" stroke="#38bdf8" stroke-width="5"/><path d="M128 78a42 42 0 1 0 0 64" fill="none" stroke="#f5b84b" stroke-width="14" stroke-linecap="round"/><circle cx="100" cy="110" r="8" fill="#38bdf8"/></svg>
+</div>
+
+<section id="services">
+<h2>Security built around your online life</h2>
+<p class="lead">Clear, practical help when something goes wrong with your accounts, and when you want to stop it happening again.</p>
+<div class="grid">
+<div class="card"><div class="ic">A</div><h3>Account recovery</h3><p>Help regaining access to hacked, locked or cloned social media accounts.</p></div>
+<div class="card"><div class="ic">P</div><h3>Fake profile removal</h3><p>Reporting and removing fake and impersonating profiles that use your name or photos.</p></div>
+<div class="card"><div class="ic">T</div><h3>Online threat tracking</h3><p>Guidance on tracing online threats and harassment and deciding what to do next.</p></div>
+<div class="card"><div class="ic">S</div><h3>Account security</h3><p>Stronger passwords, two-step login and clean-up of unknown devices and logins.</p></div>
+</div>
+</section>
+
+<section id="about">
+<h2>Technology should protect you, not put you at risk.</h2>
+<p class="lead">Connor Technologies is a small, hands-on team. We explain what happened, what can be done and what it will cost before any work starts.</p>
+<div class="grid">
+<div class="card"><h3>Secure</h3><p>Safer accounts and sensible habits that hold up.</p></div>
+<div class="card"><h3>Connect</h3><p>Plain answers by email from a real person.</p></div>
+<div class="card"><h3>Thrive</h3><p>Get back to using the internet with confidence.</p></div>
+</div>
+</section>
+
+<section id="payments">
+<h2>Payment options</h2>
+<p class="lead">We agree the price with you first. Payment details are given by email once the quote is confirmed.</p>
+<div class="grid pay">
+<div class="card"><div class="ic">C</div><h3>Chime</h3><p>Details are provided after your quote is confirmed.</p></div>
+<div class="card"><div class="ic">Z</div><h3>Zelle</h3><p>Confirm the recipient details with us before you transfer.</p></div>
+<div class="card"><div class="ic">₿</div><h3>Bitcoin</h3><p>Ask for the wallet address and confirm the amount before sending.</p></div>
+</div>
+<p class="note">Security reminder: Connor Technologies will never ask for your account password or a one-time login code. Only pay using details we sent from our official email below.</p>
+</section>
+
+<section id="faq">
+<h2>Common questions</h2>
+<p class="lead">A few quick answers before you get in touch.</p>
+<details><summary>How do I request help?</summary><p>Email us the account involved, what happened and the best way to reach you. We reply with the next steps and a quote.</p></details>
+<details><summary>Do I get a price before work starts?</summary><p>Yes. The work, the price and how you will pay are agreed before we begin.</p></details>
+<details><summary>Can you guarantee my account will be recovered?</summary><p>No. Recovery depends on the platform and the situation. We will tell you honestly what is possible.</p></details>
+<details><summary>Do you need my password?</summary><p>No. Never send passwords or verification codes by email or message.</p></details>
+</section>
+
+<section id="contact">
+<h2>Ready to secure your accounts?</h2>
+<p class="lead">Tell us what you need and we will tell you how we can help.</p>
+<a class="mail" href="mailto:AlexCybersupportteam@gmail.com">AlexCybersupportteam@gmail.com</a><br>
+<a class="btn" href="mailto:AlexCybersupportteam@gmail.com?subject=Connor%20Technologies%20service%20request">Request a service</a>
+<p style="margin:20px 0 0">Find us on <a href="https://www.facebook.com/profile.php?id=61596943047419" target="_blank" rel="noopener noreferrer" style="color:var(--sky);font-weight:600">Facebook</a>.</p>
+<p class="note">Please do not email passwords, verification codes or private keys. Describe your problem in general terms and we will agree a safe way to continue.</p>
+</section>
+</main>
+
+<footer><div class="wrap"><b>Connor Technologies</b><br>Secure • Connect • Thrive<br>Connor Technologies is an independent service and is not affiliated with Meta or Facebook.<br>© Connor Technologies</div></footer>
+</body>
+</html>
